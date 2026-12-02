@@ -10,6 +10,7 @@
 - [x] **Tema 1:** [Algoritmia y Pseudocódigo](./01-fundamentos/PSEUDOCODIGO_Tema%201/README.md) — *¡Completado!*
 - [x] **Tema 2:** [Introducción a Java](./02-introduccion-java/README.md) — *¡Completado!*
 - [ ] **Tema 3:** [Funciones y excepciones en Java](./03-funciones-y-excepciones-java/README.md) — *Material disponible*
+- [ ] **Tema 4:** [Programación orientada a objetos](./04-programacion-orientada-a-objetos/README.md) — *Material disponible*
 
 ---
 
@@ -29,8 +30,14 @@ Conceptos iniciales de Java, desde variables y operaciones hasta condiciones, bu
 ### ☕ [Tema 3 — Funciones y excepciones en Java](./03-funciones-y-excepciones-java/README.md)
 Funciones, ámbito y parámetros, junto con el manejo y lanzamiento de excepciones.
 
+### 🧱 [Tema 4 — Programación orientada a objetos](./04-programacion-orientada-a-objetos/README.md)
+Introducción y fundamentos de la programación orientada a objetos con Java.
+
 ### 🧪 [Prácticas de programación](./Practica/README.md)
 Enunciados y soluciones de las prácticas de pseudocódigo y programación en Java.
+
+### 📝 [Examen de la primera evaluación](./Evaluaciones/Primera-Evaluacion/README.md)
+Enunciado completo y soluciones Java del examen realizado el 25/11/2026.
 
 ---
 

@@ -28,3 +28,5 @@ Este tema trata las funciones en Java —incluidos el ámbito de las variables y
 ---
 
 [⬅️ Volver al menú principal](../README.md) · [⬅️ Introducción a Java](../02-introduccion-java/README.md)
+
+[➡️ Continuar con el Tema 4: Programación orientada a objetos](../04-programacion-orientada-a-objetos/README.md)
