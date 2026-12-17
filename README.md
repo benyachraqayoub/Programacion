@@ -9,7 +9,7 @@
 - [x] **Tema 0:** [Lógica Visual con Scratch](./01-fundamentos/Scratch_Tema%200/README.md) — *¡Completado!*
 - [x] **Tema 1:** [Algoritmia y Pseudocódigo](./01-fundamentos/PSEUDOCODIGO_Tema%201/README.md) — *¡Completado!*
 - [x] **Tema 2:** [Introducción a Java](./02-introduccion-java/README.md) — *¡Completado!*
-- [ ] **Tema 3:** [Funciones y excepciones en Java](./03-funciones-y-excepciones-java/README.md) — *Material disponible*
+- [x] **Tema 3:** [Funciones y excepciones en Java](./03-funciones-y-excepciones-java/README.md) — *¡Completado!*
 - [ ] **Tema 4:** [Programación orientada a objetos](./04-programacion-orientada-a-objetos/README.md) — *Material disponible*
 
 ---
